@@ -1,0 +1,7 @@
+/xdiceware
+/xdiceware.exe
+/dist/
+/coverage.out
+/result
+/result-*
+.DS_Store
